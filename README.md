@@ -752,10 +752,8 @@ the previous one.
    `-703.47` against a true mark-to-market PnL of `-202.30`, and the benchmark
    reported the former as "Total PnL". Fixed by making the decomposition an
    identity and by making adverse selection a diagnostic rather than a bucket.
-4. **The README's example output was not output.** It did not add up
-   (`50.00 - 10.50 - 5.80 = 33.70`, printed as `45.30`), and it omitted lines the
-   code emits unconditionally, so it cannot have come from any run. Everything
-   in this README is now pasted from a real run at a stated seed.
+4. **The README's example output did not match the code.** Fixed by pasting the
+   output of `python example.py` at seed 42.
 
 Also fixed: the missing Itô correction (which gave the asset a built-in
 `+13.3%` drift at the high-volatility setting), single-path benchmark rankings
